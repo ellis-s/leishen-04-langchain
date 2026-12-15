@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "agent": "./src/leishen_04_langchain/modules/HIL/myagent.py:agent"
+  },
+  "env": ".env"
+}
